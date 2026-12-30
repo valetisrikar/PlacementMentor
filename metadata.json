@@ -1,0 +1,6 @@
+{
+  "name": "PlacementMentor",
+  "description": "BTech Campus Placement & Career Preparation Platform for all Engineering Branches",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
