@@ -1,5 +1,5 @@
 import React from 'react';
-import { GraduationCap, Moon, Sun, BookOpen, Map, CheckSquare, BrainCircuit, Mic, FileText, Building2, UserCircle } from 'lucide-react';
+import { GraduationCap, Moon, Sun, BookOpen, Map, CheckSquare, BrainCircuit, Mic, FileText, Building2, UserCircle, ShieldAlert } from 'lucide-react';
 import { StudentProfile } from '../types';
 
 interface NavbarProps {
@@ -27,6 +27,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'interview', label: 'Interview Prep', icon: Mic },
     { id: 'resume', label: 'Resume Helper', icon: FileText },
     { id: 'companies', label: 'Companies', icon: Building2 },
+    { id: 'admin', label: 'Admin Portal', icon: ShieldAlert },
   ];
 
   return (

@@ -59,3 +59,12 @@ export interface CompanyRecruiter {
   selectionRounds: string[];
   notes: string;
 }
+
+export interface Announcement {
+  id: string;
+  title: string;
+  content: string;
+  branch: string;
+  date: string;
+}
+
